@@ -171,6 +171,7 @@
 		<field name="SET_WALLPAPER_HINTS"/>
 		<field name="SIGNAL_PERSISTENT_PROCESSES"/>
 		<field name="SMS_FINANCIAL_TRANSACTIONS" since="29"/>
+		<field name="START_VIEW_PERMISSION_USAGE" since="29"/>
 		<field name="STATUS_BAR"/>
 		<field name="SUBSCRIBED_FEEDS_READ" removed="23"/>
 		<field name="SUBSCRIBED_FEEDS_WRITE" removed="23"/>
@@ -9641,6 +9642,7 @@
 		<field name="BIND_IMPORTANT" since="14"/>
 		<field name="BIND_INCLUDE_CAPABILITIES" since="29"/>
 		<field name="BIND_NOT_FOREGROUND" since="8"/>
+		<field name="BIND_NOT_PERCEPTIBLE" since="29"/>
 		<field name="BIND_WAIVE_PRIORITY" since="14"/>
 		<field name="BIOMETRIC_SERVICE" since="29"/>
 		<field name="BLUETOOTH_SERVICE" since="18"/>
@@ -10053,6 +10055,7 @@
 		<field name="ACTION_USER_UNLOCKED" since="24"/>
 		<field name="ACTION_VIEW"/>
 		<field name="ACTION_VIEW_LOCUS" since="29"/>
+		<field name="ACTION_VIEW_PERMISSION_USAGE" since="29"/>
 		<field name="ACTION_VOICE_COMMAND"/>
 		<field name="ACTION_WALLPAPER_CHANGED" deprecated="16"/>
 		<field name="ACTION_WEB_SEARCH"/>
@@ -47880,6 +47883,7 @@
 		<field name="DENSITY_400" since="19"/>
 		<field name="DENSITY_420" since="23"/>
 		<field name="DENSITY_440" since="28"/>
+		<field name="DENSITY_450" since="29"/>
 		<field name="DENSITY_560" since="21"/>
 		<field name="DENSITY_600" since="29"/>
 		<field name="DENSITY_DEFAULT" since="4"/>
